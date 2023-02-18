@@ -1,0 +1,1 @@
+Olá pessoal, sou iniciante na área da programação e estou desenvolvendo um site de filmes gratuitos com a intenção de gerar lucro com a monetização. Tenho muito o que aprender e melhorias para realizar nós códigos do meu projeto e gostaria que vocês apoiassem minha criação! Desde já agradeço 
